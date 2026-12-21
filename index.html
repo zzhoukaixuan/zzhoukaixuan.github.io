@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="周凯旋，研究方向为深度多视图聚类和多视图表征学习。Kaixuan Zhou, Beijing Jiaotong University.">
+<title>周凯旋 · Kaixuan Zhou | 北京交通大学</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+<script src="manifold.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img width="37" height="37" src="mark.svg" alt="">Kaixuan Zhou</a>
+<nav id="nav" aria-label="页面导航">
+<a class="active" data-en="Home" href="#home">首页</a>
+<a data-en="Publications" href="#papers">论文成果</a>
+<a data-en="Projects" href="#research">研究项目</a>
+<a data-en="Education" href="#education">教育经历</a>
+<a data-en="Honors" href="#honors">荣誉奖项</a>
+</nav>
+<div class="tools">
+<button id="language" aria-label="Switch to English"><i data-i="globe"></i><span>EN</span></button>
+<button id="mode" aria-label="深色模式"><i data-i="moon"></i></button>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="菜单"><i data-i="menu"></i></button>
+</div></div></header>
+<main>
+<section id="home">
+<div class="wrap hero">
+<div class="intro">
+<h1><span data-en="Kaixuan Zhou">周凯旋</span><span data-en="周凯旋">Kaixuan Zhou</span></h1>
+<p class="role"><i data-i="cap"></i><span data-en="Master’s student · Beijing Jiaotong University">北京交通大学 · 硕士研究生</span></p>
+<p class="bio" data-en="I study deep multi-view clustering and representation learning at the Institute of Information Science. I’m interested in finding shared structure when views are incomplete.">我在北京交通大学信息科学研究所从事深度多视图聚类与表征学习研究，关注如何从不完整的多视图数据中发现共同结构。</p>
+<div class="social">
+<button id="mail" class="primary"><i data-i="mail"></i><span data-en="Contact me">联系我</span></button>
+<a href="https://github.com/zzhoukaixuan" target="_blank" rel="noopener"><i data-i="github"></i>GitHub</a>
+</div></div>
+<div class="art">
+<canvas id="surface" role="img" aria-label="由蓝色和紫色粒子构成的三维曲面示意" ></canvas>
+<button id="pause" aria-label="暂停动画"><i data-i="pause"></i></button>
+</div>
+</div>
+</section>
+<section class="wrap block" id="papers">
+<h2><span data-en="Publications">论文成果</span><small data-en="论文成果">Publications</small></h2>
+<article class="paper">
+<button id="figure" aria-label="放大 HAMVC 框架图"><img src="hamvc.png" alt="HAMVC — Hierarchical-Aware Multi-view Clustering"><span><i data-i="zoom"></i></span></button>
+<div class="details">
+<div class="meta"><b>IEEE TCSVT 2026</b><span data-en="First author">第一作者</span></div>
+<h3><a href="https://doi.org/10.1109/TCSVT.2026.3700140" target="_blank" rel="noopener">Beyond One-Layer Decision: Hierarchical Multi-View Clustering With Progressive Cross-Layer Fusion</a></h3>
+<p class="authors"><strong>Kaixuan Zhou</strong>, Pengyuan Li, Jiahui Zhang, Dongxia Chang, Yiming Wang, Yao Zhao</p>
+<p class="journal">IEEE Transactions on Circuits and Systems for Video Technology, 36(9), 14240–14251.</p>
+<div class="links">
+<a href="https://ieeexplore.ieee.org/document/11552730" target="_blank" rel="noopener"><i data-i="paper"></i><span data-en="Paper">论文</span></a>
+<a href="https://github.com/zzhoukaixuan/HAMVC-main" target="_blank" rel="noopener"><i data-i="github"></i><span data-en="Code">代码</span></a>
+<button id="cite"><i data-i="quote"></i>BibTeX</button>
+<button id="abstract" aria-expanded="false" aria-controls="summary"><i data-i="book"></i><span data-en="Summary">摘要</span></button>
+</div>
+<p id="summary" hidden data-en="HAMVC propagates affinity information from shallow to deep encoder layers, bringing local structure into semantic representations. It aligns the shared manifold across views while preserving complementary information specific to each view.">编码器的浅层保留局部结构，深层则提取语义信息。HAMVC 通过跨层亲和传播将浅层结构逐步融入深层表征，再用流形不变多样性学习对齐不同视图中的共有结构，同时保留各视图的互补信息。</p>
+</div></article>
+</section>
+<section class="tint" id="research"><div class="wrap block">
+<h2><span data-en="Research & Projects">研究项目</span><small data-en="研究项目">Research & Projects</small></h2>
+<div class="projects">
+<article><div class="projecttop"><i data-i="nodes"></i><span data-en="Ongoing research">在研课题</span></div>
+<h3 data-en="Incomplete multi-view clustering">不完整多视图聚类</h3>
+<p data-en="Different views of a sample can capture different aspects of the same object. I study how to use the available views to group similar samples when some observations are missing.">同一个对象可以用不同的特征来描述。如果部分特征缺失，怎样判断两个对象是否相似？我关注如何充分利用仍然可见的视图，在信息不完整的条件下进行聚类。</p>
+<button id="method"><i data-i="layers"></i><span data-en="Research questions">查看研究问题</span></button>
+</article>
+<article><div class="projecttop"><i data-i="terminal"></i><span data-en="Open source">开源项目</span></div>
+<h3>MiniClaudeCode</h3>
+<p data-en="A command-line coding agent for long-running tasks. It manages context and tool permissions, separates parallel work in Git worktrees, and supports external tools through MCP.">面向长程编程任务的命令行智能体。我将工具调用、权限审批与上下文管理分开，用 Git Worktree 隔离多个智能体的工作区，并通过 MCP 支持外部工具扩展。</p>
+<a href="https://github.com/zzhoukaixuan/mini-claude-code" target="_blank" rel="noopener"><i data-i="github"></i><span data-en="View repository">查看项目代码</span></a>
+</article></div>
+</div></section>
+<div class="wrap block history">
+<section id="education"><h2><span data-en="Education">教育经历</span><small data-en="教育经历">Education</small></h2>
+<ol class="timeline">
+<li><time data-en="Sep 2024 – Present">2024.09 — 至今</time><h3 data-en="Beijing Jiaotong University">北京交通大学</h3><p data-en="M.S. in Control Science and Engineering · In progress">控制科学与工程 · 硕士在读</p></li>
+<li><time data-en="Sep 2020 – Jun 2024">2020.09 — 2024.06</time><h3 data-en="Beijing Jiaotong University">北京交通大学</h3><p data-en="B.S. in Internet of Things Engineering">物联网工程 · 学士</p></li>
+</ol></section>
+<section id="honors"><h2><span data-en="Honors">荣誉奖项</span><small data-en="荣誉奖项">Honors</small></h2>
+<ul class="awards">
+<li><time>2026</time><span data-en="National Scholarship for Graduate Students">研究生国家奖学金</span></li>
+<li><time>2025</time><span data-en="First-Class Academic Scholarship">一等学业奖学金</span></li>
+<li><time>2023</time><span data-en="9th China International “Internet+” Competition, Beijing · Second Prize (Industry Track) and Third Prize (Higher Education Track)">第九届“互联网+”大学生创新创业大赛<small data-en="">北京市二等奖（产业命题赛道）、三等奖（高教主赛道）</small></span></li>
+<li><time>2022</time><span data-en="National Undergraduate Innovation and Entrepreneurship Training Program">国家级大学生创新创业训练项目</span></li>
+</ul></section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 Kaixuan Zhou</span><a href="mailto:24120309@bjtu.edu.cn"><i data-i="mail"></i>24120309@bjtu.edu.cn</a><a href="#home" data-en="Back to top">返回顶部</a></div></footer>
+<dialog id="popup"><div class="dialogBar"><h3 id="dialogtitle"></h3><button id="close" aria-label="关闭"><i data-i="x"></i></button></div>
+<div id="content"></div></dialog>
+</body></html>
